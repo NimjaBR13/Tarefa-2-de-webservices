@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastros</title>
+    <link rel="Stylesheet" href="style.css">
+</head>
+<body>
+<h1 id="primeroH">Lista de cadastros:</h1>
+<table>
+    <tr>
+        <td>
+            <form onsubmit="event.preventDefault();onformsubmit();validate();" autocomplete="off">
+                <div>
+                    <label>Nome Completo</label><label class="validation-error hide" id="nomeError">Campo obrigatório.</label>
+                    <input type="text" id="NomeCad" name="NomeCad" placeholder="Digite seu nome...">
+                </div>
+                <div>
+                    <label>Idade</label><label class="validation-error hide" id="idadeError">Campo obrigatório.</label>
+                    <input type="number" id="IdadeCad" name="IdadeCad" placeholder="Digite sua idade...">
+                </div>
+                <div>
+                    <label>Nacionalidade</label><label class="validation-error hide" id="nacionalidadeError">Campo obrigatório.</label>
+                    <input type="text" id="NacionalidadeCad" name="NacionalidadeCad" placeholder="Digite sua nacionalidade...">
+                </div>
+                <div>
+                    <label>Profissão</label><label class="validation-error hide" id="profissaoError">Campo obrigatório.</label>
+                    <input type="text" id="ProfissaoCad" name="ProfissaoCad" placeholder="Digite sua profissão...">
+                </div>
+                <div class="botaocad">
+                    <input type="submit" value="Cadastrar" id="btnCad">
+                </div>
+            </form>
+        </td>
+        <td>
+            <table class="lista" id="listaCad">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th>Nacionalidade</th>
+                        <th>Profissão</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+</table>
+    <script src="index.js"></script>
+</body>
+</html>
